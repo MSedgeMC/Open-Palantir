@@ -6,6 +6,10 @@ A drop-in, keyless 3D globe for exploring public signals around the world.
 
 The app starts in a free OSM/Re:Earth map mode and runs locally in your browser. Install it, start it, and explore live public data without configuring anything first.
 
+## Preview
+
+![Open Palantir globe interface](docs/media/hero-open-source-reveal.gif)
+
 ## Start using it
 
 Requirements: Node.js 24.14.x or 26.x.
