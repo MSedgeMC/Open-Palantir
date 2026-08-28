@@ -8,7 +8,7 @@ The app starts in a free OSM/Re:Earth map mode and runs locally in your browser.
 
 ## Preview
 
-![Open Palantir globe interface](docs/media/hero-open-source-reveal.gif)
+![Open Palantir globe interface](docs/media/open-palantir-current.png)
 
 ## Start using it
 
